@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catch My Love! 💖</title>
+  <link rel="stylesheet" href="css/index.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="background-hearts"></div>
+  <div class="game-container">
+    <div class="score">💕Clicks: <span id="score">0</span> / 14 💕 </div>
+    <h1>Catch My Love!💖</h1>
+    <div id="instructions">
+    Click on the heart to catch it!💘
+    </div>
+    <div id="game-area">
+      <div id="heart">💖</div>
+    </div>
+    <div id="message"></div>
+    <div id="proposal" class="hidden">
+      <h2>You caught my heart💝</h2>
+      <h2>Will you be my Valentine?</h2>
+      <button id="yesBtn">Yes 💖</button>
+      <button id="noBtn">No 🤨</button>
+    </div>
+
+    <div id="celebration" class="hidden">
+      <h1>He said YES!!!😘💖</h1>
+      <button onclick="location.reload()">Play Again 😆</button>
+    </div>
+  </div>
+
+  <canvas id="confetti"></canvas>
+
+  <script src="js/index.js"></script>
+</body>
+</html>
